@@ -12,11 +12,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/FasterXML/jackson-core"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/FasterXML/jackson-core.git"
+    version: "ddd8d4eb98039eb43aacf46e92612c2d3ac30bc2"
+    closest_version: "jackson-core-2.12.0"
   }
-  version: "2.12"
   last_upgrade_date { year: 2020 month: 8 day: 5 }
   license_type: NOTICE
 }
